@@ -1,3 +1,4 @@
+# 项目的正确部署方式
 * 打开git bash
 * git clone https://github.com/letusskate/parking_api.git
 * pycharm open 这个文件夹
